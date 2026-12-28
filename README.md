@@ -1,6 +1,5 @@
 # WikiProject Africa: Editorial Prioritization Tool
  
-[![Tests](https://github.com/hadassahmwazemba/editor-tool-wikiproject/actions/workflows/tests.yml/badge.svg)](https://github.com/hadassahmwazemba/editor-tool-wikiproject/actions/workflows/tests.yml)
  
 A Streamlit app that helps Wikipedia editors decide which African articles to improve or translate next, based on what people actually read.
  
