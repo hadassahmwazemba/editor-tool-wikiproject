@@ -69,7 +69,7 @@ if not df.empty:
         selected_i_list = col_importance.multiselect(
             "Importance",
             options=importance_order,
-            default=["Low-Class"],
+            default=["Top-Class", "High-Class"],
             help="\n".join(f"- **{name}:** {desc}" for name, desc in IMPORTANCE_DESCRIPTIONS.items())
         )
 

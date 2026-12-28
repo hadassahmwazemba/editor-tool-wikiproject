@@ -16,19 +16,20 @@ QUALITY_COLORS = {
 
 STYLES = """
 <style>
-[data-testid="stMainBlockContainer"] { max-width: 1120px; padding-top: 4rem; }
+[data-testid="stMainBlockContainer"] { max-width: 1120px; padding: 4rem 2.5rem; }
 
-/* Welcome only redirects to the Introduction, so it is left out of the menu. */
+
 [data-testid="stSidebarNavItems"] li:first-child { display: none; }
 
-/* Introduction banner: the same navy as the ocean, so the photo has no edge. */
-.st-key-hero { background: #0A0A32; border-radius: 6px; padding: 0 0 0 3rem; overflow: hidden; }
+
+.st-key-hero { background: #0A0A32; border-radius: 6px; padding: 0 0 0 2.25rem; overflow: hidden; }
 .st-key-hero [data-testid="stColumn"]:first-child { padding: 1.75rem 0; }
 .st-key-hero h1, .st-key-hero p { color: #FFFFFF; }
+.st-key-hero h1 { font-size: 2.2rem; }
 .st-key-hero p { max-width: 34rem; }
 .st-key-hero [data-testid="stImage"] img { border-radius: 0; }
 .st-key-hero [data-testid="stPageLink"] a {
-    background: #F3D9A0; border-radius: 4px; padding: 0.6rem 1.1rem;
+    background: #F3D9A0; border-radius: 4px; padding: 0.6rem 0.65rem;
 }
 .st-key-hero [data-testid="stPageLink"] a p { color: #0A0A32; font-weight: 600; }
 .st-key-hero [data-testid="stPageLink"] a:hover { background: #FFE9BD; }
@@ -52,9 +53,10 @@ STYLES = """
 .quality-steps .current { color: #17163B; font-weight: 700; }
 
 @media (max-width: 640px) {
+    [data-testid="stMainBlockContainer"] { padding: 4rem 1rem; }
     .st-key-hero { padding: 0 1.25rem; }
     .st-key-hero [data-testid="stColumn"]:first-child { padding: 1rem 0 0; }
-    [data-testid="stMain"] h1 { font-size: 2.1rem; }
+    [data-testid="stMain"] h1 { font-size: 1.9rem; }
     [data-testid="stMain"] [data-testid="stHorizontalBlock"] { gap: 1.25rem; }
 }
 </style>
