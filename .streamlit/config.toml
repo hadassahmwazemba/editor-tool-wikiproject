@@ -1,0 +1,21 @@
+
+[theme]
+base = "light"
+primaryColor = "#2F6B2A"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F0F3F7"
+textColor = "#17163B"
+linkColor = "#1F5FA8"
+borderColor = "#D3D9E3"
+baseRadius = "4px"
+baseFontSize = 19
+font = "'Times New Roman', Times, serif"
+headingFont = "'Libertinus Serif':https://fonts.googleapis.com/css2?family=Libertinus+Serif:wght@400;600;700&display=swap, Georgia, serif"
+headingFontSizes = ["2.75rem", "2rem", "1.5rem"]
+headingFontWeights = [600, 600, 600]
+
+[theme.sidebar]
+backgroundColor = "#0A0A32"
+secondaryBackgroundColor = "#23234F"
+textColor = "#E9ECF5"
+borderColor = "#23234F"

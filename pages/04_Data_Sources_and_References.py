@@ -1,28 +1,33 @@
 import streamlit as st
 
-st.set_page_config(page_title="Data Sources & References", layout="wide")
+from ui import setup_page
 
-st.title("Data Sources & Reference Information")
-st.divider()
+setup_page("Data Sources and References")
 
-st.subheader("Data Sources")
-st.write("The data used in this tool is aggregated from the following open datasets:")
-st.markdown("""
-* **Wikimedia Analytics (Pageviews):** [Country Project Page Datasets](https://analytics.wikimedia.org/published/datasets/country_project_page/) - Used to derive median monthly traffic.
-* **WP1.0 OpenZIM:** [WikiProject Africa Articles](https://wp1.openzim.org/#/project/Africa/articles) - The primary source for the project list.
+st.title("Data sources and references", anchor=False)
+st.space("small")
+
+sources, references = st.columns(2, gap="large")
+
+with sources:
+    st.subheader("Where the data comes from", anchor=False)
+    st.markdown("""
+**[Wikimedia Analytics country datasets](https://analytics.wikimedia.org/published/datasets/country_project_page/)**  
+Pageviews by country, used to work out median monthly views.
+
+**[WP 1.0 article list](https://wp1.openzim.org/#/project/Africa/articles)**  
+The articles in WikiProject Africa.
 """)
 
-st.divider()
+with references:
+    st.subheader("Learn more", anchor=False)
+    st.markdown("""
+**[WikiProject Africa](https://en.wikipedia.org/wiki/Wikipedia:WikiProject_Africa)**  
+The project's main page.
 
-st.subheader("Project References")
-st.write("These resources define the scope and assessment standards for the project:")
-st.markdown("""
-* **WikiProject Africa:** [Main Project Page](https://en.wikipedia.org/wiki/Wikipedia:WikiProject_Africa)
-* **Content Assessment:** [Wikipedia Assessment Scale](https://en.wikipedia.org/wiki/Wikipedia:Content_assessment)
+**[Wikipedia's assessment scale](https://en.wikipedia.org/wiki/Wikipedia:Content_assessment)**  
+What each quality class means.
+
+**[Introduction to editing](https://en.wikipedia.org/wiki/Help:Editing)**  
+Start here if you're new to editing Wikipedia.
 """)
-
-st.divider()
-
-st.subheader("Contributor Guide")
-st.write("New to editing? Use the link below to learn how to improve Wikipedia articles:")
-st.write("**[Help: Introduction to Editing](https://en.wikipedia.org/wiki/Help:Editing)**")
